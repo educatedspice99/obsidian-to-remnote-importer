@@ -1,0 +1,41 @@
+{
+  "name": "obsidian2remnote",
+  "version": "0.9.10",
+  "private": true,
+  "description": "Import Markdown notes and Obsidian vaults into RemNote",
+  "scripts": {
+    "test": "node scripts/build-linking-test-vault.mjs && node --test",
+    "check": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && node scripts/serve.mjs"
+  },
+  "keywords": [],
+  "author": "educatedspice99",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@remnote/plugin-sdk": "^0.0.46",
+    "jszip": "^3.10.2",
+    "micromark": "^4.0.3",
+    "micromark-extension-gfm": "^3.0.0",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "remark-gfm": "^4.0.1",
+    "remark-parse": "^11.0.0",
+    "unified": "^11.0.5",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.93",
+    "@types/react-dom": "^17.0.26",
+    "esbuild": "^0.25.12",
+    "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/educatedspice99/obsidian-to-remnote-importer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/educatedspice99/obsidian-to-remnote-importer/issues"
+  }
+}

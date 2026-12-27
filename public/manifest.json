@@ -1,0 +1,26 @@
+{
+  "manifestVersion": 1,
+  "id": "obsidian2remnote",
+  "name": "Obsidian Importer",
+  "author": "educatedspice99",
+  "repoUrl": "https://github.com/educatedspice99/obsidian-to-remnote-importer",
+  "version": {
+    "major": 0,
+    "minor": 9,
+    "patch": 10
+  },
+  "theme": [],
+  "enableOnMobile": false,
+  "description": "Import Markdown notes or an Obsidian vault ZIP, with typed properties, date mapping and optional flashcard-tag behavior.",
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "ReadCreateModify"
+    },
+    {
+      "type": "KnowledgeBaseInfo",
+      "level": "Read"
+    }
+  ]
+}
